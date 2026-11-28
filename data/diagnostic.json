@@ -1,7 +1,7 @@
 {
   "version": 8,
   "source": "oracles_elixir + riot_esports",
-  "started": "2026-11-28T14:39:56Z",
+  "started": "2026-11-28T23:01:54Z",
   "steps": [
     {
       "step": "history file: 66070 rows (full file, not windowed)",
@@ -161,5 +161,5 @@
       ]
     ]
   },
-  "finished": "2026-11-28T14:59:28Z"
+  "finished": "2026-11-28T23:21:33Z"
 }
