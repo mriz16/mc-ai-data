@@ -1,7 +1,7 @@
 {
   "version": 8,
   "source": "oracles_elixir + riot_esports",
-  "started": "2026-12-17T11:59:46Z",
+  "started": "2026-12-17T17:43:08Z",
   "steps": [
     {
       "step": "history file: 66070 rows (full file, not windowed)",
@@ -51,7 +51,7 @@
   "history_file_rows": 66070,
   "oe_rows": 66070,
   "oe_newest": "2026-07-28",
-  "riot_events": 2973,
+  "riot_events": 2942,
   "riot_games_found": 689,
   "side_resolved": 649,
   "side_fallback": 40,
@@ -161,5 +161,5 @@
       ]
     ]
   },
-  "finished": "2026-12-17T12:18:32Z"
+  "finished": "2026-12-17T18:02:47Z"
 }
