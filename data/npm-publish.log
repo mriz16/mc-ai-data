@@ -1,18 +1,18 @@
-=== npm publish attempt 2026-12-31 13:51 UTC ===
+=== npm publish attempt 2026-12-31 23:12 UTC ===
 token present: yes (length 40)
 --- npm whoami ---
 npm error code E401
 npm error 401 Unauthorized - GET https://registry.npmjs.org/-/whoami
-npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-31T13_51_41_023Z-debug-0.log
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-31T23_12_03_762Z-debug-0.log
 (whoami failed - token invalid, expired, or wrong type)
 --- npm version ---
-v1.0.528
+v1.0.529
 --- npm publish ---
 npm warn publish npm auto-corrected some errors in your package.json when publishing.  Please run "npm pkg fix" to address these errors.
 npm warn publish errors corrected:
 npm warn publish "repository.url" was normalized to "git+https://github.com/mriz16/mc-ai-data.git"
 npm notice
-npm notice 📦  mc-ai-data-mriz16@1.0.528
+npm notice 📦  mc-ai-data-mriz16@1.0.529
 npm notice Tarball Contents
 npm notice 3.5kB data/diagnostic.json
 npm notice 7.8MB data/latest.json
@@ -20,21 +20,21 @@ npm notice 408B data/npm-publish.log
 npm notice 355B package.json
 npm notice Tarball Details
 npm notice name: mc-ai-data-mriz16
-npm notice version: 1.0.528
-npm notice filename: mc-ai-data-mriz16-1.0.528.tgz
+npm notice version: 1.0.529
+npm notice filename: mc-ai-data-mriz16-1.0.529.tgz
 npm notice package size: 1.2 MB
 npm notice unpacked size: 7.8 MB
-npm notice shasum: ec05cf729bc06f1f8da6822e46c3309adf8e3adb
-npm notice integrity: sha512-uZW+0VzwoNhsI[...]1E0uMpoQJ/a9Q==
+npm notice shasum: 07a83bfbc50f8254df52f8299ef0c76d5fce5dc5
+npm notice integrity: sha512-jjzu4PFTwIChH[...]fKrPsjpMh20SQ==
 npm notice total files: 4
 npm notice
 npm notice Publishing to https://registry.npmjs.org/ with tag latest and public access
 npm error code E404
 npm error 404 Not Found - PUT https://registry.npmjs.org/mc-ai-data-mriz16 - Not found
 npm error 404
-npm error 404  'mc-ai-data-mriz16@1.0.528' is not in this registry.
+npm error 404  'mc-ai-data-mriz16@1.0.529' is not in this registry.
 npm error 404
 npm error 404 Note that you can also install from a
 npm error 404 tarball, folder, http url, or git url.
-npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-31T13_51_41_599Z-debug-0.log
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-31T23_12_04_368Z-debug-0.log
 exit code: 1
